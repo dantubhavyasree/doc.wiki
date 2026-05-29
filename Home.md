@@ -50,7 +50,7 @@ To successfully build an ML model, the dataset is divided into three distinct se
 * **Resource:** Akshon recommended researching **Peter Norvig’s Sudoku approach**, which relies on **Constraint Propagation**.
 * **Next Steps:** We have started combining constraint propagation concepts with our current project structure to create a smarter, more efficient solver.
 
-## may 28,2026
+## 📅 May 28,2026
 
 # Presentation Tips
 
