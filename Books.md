@@ -1,0 +1,13 @@
+- A Course in Machine Learning — Hal Daumé III
+- NumPy Documentation
+- Bridge - card game
+- Cryptography and network security
+- Hacker News (Y Combinator)
+- A History of Philosophy by welldoram
+- The Problems of Philosophy — Bertrand Russell
+- Why I Am an Atheist — Bhaghat Singh
+- UNIX Systems Programming
+- The Design of the UNIX Operating System — Maurice J. Bach
+- FreeBSD Documentation
+- ⭐ xkcd - sarcastic memes
+- 3blue1brown - youtube channel for machine learning
