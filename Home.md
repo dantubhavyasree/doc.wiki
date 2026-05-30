@@ -1,5 +1,4 @@
 # My Learnings
-## Topics
 ### Projects
 - [[nonogram]]
 ### Explored
