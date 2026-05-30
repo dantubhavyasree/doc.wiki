@@ -6,5 +6,5 @@
 - [[Neutral networks]]
 - [[Presentation tips]]
 - [[Open source]]
-## Recommendations
+### Recommendations
 - [[Books]]
