@@ -2,7 +2,6 @@
 ## Topics
 ### Projects
 - [[nonogram]]
-- [[nonogram v.2]]
 ### Explored
 - [[machine learning]]
 - [[neutral networks]]
