@@ -1,8 +1,10 @@
 # My Learnings
 ### Projects
-- [[nonogram]]
+- [[Nonogram]]
 ### Explored
-- [[machine learning]]
-- [[neutral networks]]
-- [[presentation tips]]
-- [[open source]]
+- [[Machine learning]]
+- [[Neutral networks]]
+- [[Presentation tips]]
+- [[Open source]]
+## Recommendations
+- [[Books]]
