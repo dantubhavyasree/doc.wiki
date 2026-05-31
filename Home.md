@@ -6,6 +6,6 @@
 - [[Neutral networks]]
 - [[Presentation tips]]
 - [[Open source]]
-- [[database-invoices]]
+- [[Database-Invoices]]
 ### Recommendations
 - [[Books]]
