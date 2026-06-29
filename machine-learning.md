@@ -2,6 +2,12 @@
 ### Topic: Machine Learning (ML) Fundamentals
 Unlike traditional programming where an input and a program yield an output, Machine Learning predicts the underlying program by analyzing given inputs and outputs.it is graphical represntation
 
+* **1. Supervised Learning**
+In supervised learning, the model learns from labeled data, where the correct answer is already known.
+
+* **2. Unsupervised Learning**
+In unsupervised learning, the model works with unlabeled data and tries to find hidden structures or patterns
+
 #### **Mathematical Analogy**
 Using a basic linear equation:
 $$f(x) = w_1 + w_2(x)$$
