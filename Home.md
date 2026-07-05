@@ -7,5 +7,6 @@
 - [[Presentation tips]]
 - [[Open source]]
 - [[Database-Invoices]]
+- [[puzzles]]
 ### Recommendations
 - [[Books]]
