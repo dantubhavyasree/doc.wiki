@@ -11,3 +11,5 @@
 - FreeBSD Documentation
 - ⭐ xkcd - sarcastic memes
 - 3blue1brown - youtube channel for machine learning
+- [The Unreasonable Effectiveness of Mathematics in the Natural Sciences](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/wigner.pdf)
+- mathematical universe by tegmark
